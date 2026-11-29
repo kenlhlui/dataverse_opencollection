@@ -1,8 +1,8 @@
 # Dataverse OpenAPI Availability
 
-_Last updated: 2026-11-22 05:41:31 UTC_
+_Last updated: 2026-11-29 06:14:31 UTC_
 
-_Overall availability: 100/151 (66.23%)_
+_Overall availability: 102/151 (67.55%)_
 
 > [!WARNING]
 > Availability results are based on automated checks performed from GitHub Actions. Some installations may block automated traffic or be temporarily unavailable due to maintenance, resulting in false negatives. If you believe an availability result is incorrect, please verify it with the installation administrators.
@@ -61,10 +61,10 @@ _Overall availability: 100/151 (66.23%)_
   <td><a href="https://dataverse.asu.edu/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>AUSSDA Dataverse</td>
   <td><a href="https://data.aussda.at">data.aussda.at</a></td>
-  <td>-</td>
+  <td><a href="https://data.aussda.at/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>❌</td>
@@ -91,10 +91,10 @@ _Overall availability: 100/151 (66.23%)_
   <td><a href="https://dataverse.bhp.org.bw/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>BRIN Dataverse</td>
   <td><a href="https://data.brin.go.id">data.brin.go.id</a></td>
-  <td>-</td>
+  <td><a href="https://data.brin.go.id/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -139,10 +139,10 @@ _Overall availability: 100/151 (66.23%)_
   <td><a href="https://data.cimmyt.org/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>CIRAD Dataverse</td>
   <td><a href="https://dataverse.cirad.fr">dataverse.cirad.fr</a></td>
-  <td>-</td>
+  <td><a href="https://dataverse.cirad.fr/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -403,10 +403,10 @@ _Overall availability: 100/151 (66.23%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>ICRISAT</td>
   <td><a href="https://dataverse.icrisat.org">dataverse.icrisat.org</a></td>
-  <td><a href="https://dataverse.icrisat.org/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -703,10 +703,10 @@ _Overall availability: 100/151 (66.23%)_
   <td><a href="https://dataverse.javeriana.edu.co/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>Repositorio de Datos Universidad Distrital Francisco José de Caldas</td>
   <td><a href="https://datosinvestigacion.udistrital.edu.co">datosinvestigacion.udistrital.edu.co</a></td>
-  <td><a href="https://datosinvestigacion.udistrital.edu.co/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -895,22 +895,22 @@ _Overall availability: 100/151 (66.23%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>USC Dataverse</td>
   <td><a href="https://dataverse.carc.usc.edu">dataverse.carc.usc.edu</a></td>
+  <td><a href="https://dataverse.carc.usc.edu/openapi">OpenAPI</a></td>
+</tr>
+<tr>
+  <td>❌</td>
+  <td>VTTI</td>
+  <td><a href="https://dataverse.vtti.vt.edu">dataverse.vtti.vt.edu</a></td>
   <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
-  <td>VTTI</td>
-  <td><a href="https://dataverse.vtti.vt.edu">dataverse.vtti.vt.edu</a></td>
-  <td><a href="https://dataverse.vtti.vt.edu/openapi">OpenAPI</a></td>
-</tr>
-<tr>
-  <td>❌</td>
   <td>World Agroforestry - Research Data Repository</td>
   <td><a href="https://data.worldagroforestry.org">data.worldagroforestry.org</a></td>
-  <td>-</td>
+  <td><a href="https://data.worldagroforestry.org/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
