@@ -1,8 +1,8 @@
 # Dataverse OpenAPI Availability
 
-_Last updated: 2026-11-29 06:14:31 UTC_
+_Last updated: 2026-12-06 06:26:56 UTC_
 
-_Overall availability: 102/151 (67.55%)_
+_Overall availability: 96/152 (63.16%)_
 
 > [!WARNING]
 > Availability results are based on automated checks performed from GitHub Actions. Some installations may block automated traffic or be temporarily unavailable due to maintenance, resulting in false negatives. If you believe an availability result is incorrect, please verify it with the installation administrators.
@@ -289,10 +289,10 @@ _Overall availability: 102/151 (67.55%)_
   <td><a href="https://dataverse.nl/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>DataverseNO</td>
   <td><a href="https://dataverse.no">dataverse.no</a></td>
-  <td><a href="https://dataverse.no/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -325,10 +325,10 @@ _Overall availability: 102/151 (67.55%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>DR-NTU (Data)</td>
   <td><a href="https://researchdata.ntu.edu.sg">researchdata.ntu.edu.sg</a></td>
-  <td><a href="https://researchdata.ntu.edu.sg/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -421,10 +421,10 @@ _Overall availability: 102/151 (67.55%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>IFDC Dataverse</td>
   <td><a href="https://dataverse.ifdc.org">dataverse.ifdc.org</a></td>
-  <td>-</td>
+  <td><a href="https://dataverse.ifdc.org/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -457,10 +457,10 @@ _Overall availability: 102/151 (67.55%)_
   <td><a href="https://data.fdz.ioer.de/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>IPGP Research Collection</td>
   <td><a href="https://dataverse.ipgp.fr">dataverse.ipgp.fr</a></td>
-  <td><a href="https://dataverse.ipgp.fr/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -481,10 +481,10 @@ _Overall availability: 102/151 (67.55%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>JPL Open Repository</td>
   <td><a href="https://dataverse.jpl.nasa.gov">dataverse.jpl.nasa.gov</a></td>
-  <td><a href="https://dataverse.jpl.nasa.gov/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -691,10 +691,10 @@ _Overall availability: 102/151 (67.55%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>Repositorio de Datos de la Universidad del Pacífico (DatasetsUP)</td>
   <td><a href="https://datasets.up.edu.pe">datasets.up.edu.pe</a></td>
-  <td><a href="https://datasets.up.edu.pe/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -799,10 +799,10 @@ _Overall availability: 102/151 (67.55%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>Tecnológico de Monterrey Data Hub</td>
   <td><a href="https://datahub.tec.mx">datahub.tec.mx</a></td>
-  <td><a href="https://datahub.tec.mx/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -827,6 +827,12 @@ _Overall availability: 102/151 (67.55%)_
   <td>TUDOdata</td>
   <td><a href="https://data.tu-dortmund.de">data.tu-dortmund.de</a></td>
   <td><a href="https://data.tu-dortmund.de/openapi">OpenAPI</a></td>
+</tr>
+<tr>
+  <td>❌</td>
+  <td>UaRD — National Research Data Repository (Національний репозитарій дослідницьких даних)</td>
+  <td><a href="https://uard.dntb.gov.ua">uard.dntb.gov.ua</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -907,10 +913,10 @@ _Overall availability: 102/151 (67.55%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>World Agroforestry - Research Data Repository</td>
   <td><a href="https://data.worldagroforestry.org">data.worldagroforestry.org</a></td>
-  <td><a href="https://data.worldagroforestry.org/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
