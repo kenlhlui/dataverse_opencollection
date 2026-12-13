@@ -1,8 +1,8 @@
 # Dataverse OpenAPI Availability
 
-_Last updated: 2026-12-06 06:26:56 UTC_
+_Last updated: 2026-12-13 12:15:20 UTC_
 
-_Overall availability: 96/152 (63.16%)_
+_Overall availability: 101/152 (66.45%)_
 
 > [!WARNING]
 > Availability results are based on automated checks performed from GitHub Actions. Some installations may block automated traffic or be temporarily unavailable due to maintenance, resulting in false negatives. If you believe an availability result is incorrect, please verify it with the installation administrators.
@@ -109,16 +109,16 @@ _Overall availability: 96/152 (63.16%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>Centro Brasileiro de Pesquisas Físicas - CBPF</td>
   <td><a href="https://dataverse.cbpf.br">dataverse.cbpf.br</a></td>
-  <td><a href="https://dataverse.cbpf.br/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>CESA | Repositorio de datos académicos</td>
   <td><a href="https://opendata.cesa.edu.co">opendata.cesa.edu.co</a></td>
-  <td><a href="https://opendata.cesa.edu.co/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -139,10 +139,10 @@ _Overall availability: 96/152 (63.16%)_
   <td><a href="https://data.cimmyt.org/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>CIRAD Dataverse</td>
   <td><a href="https://dataverse.cirad.fr">dataverse.cirad.fr</a></td>
-  <td><a href="https://dataverse.cirad.fr/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -217,10 +217,10 @@ _Overall availability: 96/152 (63.16%)_
   <td><a href="https://dare.uol.de/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>Dartmouth Dataverse</td>
   <td><a href="https://dataverse.dartmouth.edu">dataverse.dartmouth.edu</a></td>
-  <td>-</td>
+  <td><a href="https://dataverse.dartmouth.edu/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -235,10 +235,10 @@ _Overall availability: 96/152 (63.16%)_
   <td><a href="https://dataverse.ird.fr/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>data.sciencespo</td>
   <td><a href="https://data.sciencespo.fr">data.sciencespo.fr</a></td>
-  <td><a href="https://data.sciencespo.fr/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -289,10 +289,10 @@ _Overall availability: 96/152 (63.16%)_
   <td><a href="https://dataverse.nl/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>DataverseNO</td>
   <td><a href="https://dataverse.no">dataverse.no</a></td>
-  <td>-</td>
+  <td><a href="https://dataverse.no/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -313,10 +313,10 @@ _Overall availability: 96/152 (63.16%)_
   <td><a href="https://datospararesiliencia.cl/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>DeiC Dataverse</td>
   <td><a href="https://dataverse.deic.dk">dataverse.deic.dk</a></td>
-  <td>-</td>
+  <td><a href="https://dataverse.deic.dk/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>❌</td>
@@ -325,10 +325,10 @@ _Overall availability: 96/152 (63.16%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>DR-NTU (Data)</td>
   <td><a href="https://researchdata.ntu.edu.sg">researchdata.ntu.edu.sg</a></td>
-  <td>-</td>
+  <td><a href="https://researchdata.ntu.edu.sg/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>❌</td>
@@ -403,10 +403,10 @@ _Overall availability: 96/152 (63.16%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>ICRISAT</td>
   <td><a href="https://dataverse.icrisat.org">dataverse.icrisat.org</a></td>
-  <td>-</td>
+  <td><a href="https://dataverse.icrisat.org/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>❌</td>
@@ -445,10 +445,10 @@ _Overall availability: 96/152 (63.16%)_
   <td><a href="https://dataverse.pushdom.ru/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>International Potato Center</td>
   <td><a href="https://data.cipotato.org">data.cipotato.org</a></td>
-  <td>-</td>
+  <td><a href="https://data.cipotato.org/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -481,10 +481,10 @@ _Overall availability: 96/152 (63.16%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>JPL Open Repository</td>
   <td><a href="https://dataverse.jpl.nasa.gov">dataverse.jpl.nasa.gov</a></td>
-  <td>-</td>
+  <td><a href="https://dataverse.jpl.nasa.gov/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>❌</td>
@@ -907,16 +907,16 @@ _Overall availability: 96/152 (63.16%)_
   <td><a href="https://dataverse.carc.usc.edu/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>VTTI</td>
   <td><a href="https://dataverse.vtti.vt.edu">dataverse.vtti.vt.edu</a></td>
-  <td>-</td>
+  <td><a href="https://dataverse.vtti.vt.edu/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>World Agroforestry - Research Data Repository</td>
   <td><a href="https://data.worldagroforestry.org">data.worldagroforestry.org</a></td>
-  <td>-</td>
+  <td><a href="https://data.worldagroforestry.org/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
