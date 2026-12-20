@@ -1,8 +1,8 @@
 # Dataverse OpenAPI Availability
 
-_Last updated: 2026-12-13 12:15:20 UTC_
+_Last updated: 2026-12-20 04:05:26 UTC_
 
-_Overall availability: 101/152 (66.45%)_
+_Overall availability: 87/152 (57.24%)_
 
 > [!WARNING]
 > Availability results are based on automated checks performed from GitHub Actions. Some installations may block automated traffic or be temporarily unavailable due to maintenance, resulting in false negatives. If you believe an availability result is incorrect, please verify it with the installation administrators.
@@ -97,10 +97,10 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://data.brin.go.id/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>BSC Dataverse</td>
   <td><a href="https://dataverse.bsc.es">dataverse.bsc.es</a></td>
-  <td><a href="https://dataverse.bsc.es/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -109,16 +109,16 @@ _Overall availability: 101/152 (66.45%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>Centro Brasileiro de Pesquisas Físicas - CBPF</td>
   <td><a href="https://dataverse.cbpf.br">dataverse.cbpf.br</a></td>
-  <td>-</td>
+  <td><a href="https://dataverse.cbpf.br/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>CESA | Repositorio de datos académicos</td>
   <td><a href="https://opendata.cesa.edu.co">opendata.cesa.edu.co</a></td>
-  <td>-</td>
+  <td><a href="https://opendata.cesa.edu.co/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -145,10 +145,10 @@ _Overall availability: 101/152 (66.45%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>CORA. Research Data Repository (RDR)</td>
   <td><a href="https://dataverse.csuc.cat">dataverse.csuc.cat</a></td>
-  <td><a href="https://dataverse.csuc.cat/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -187,28 +187,28 @@ _Overall availability: 101/152 (66.45%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>DANS Data Station Archaeology</td>
   <td><a href="https://archaeology.datastations.nl">archaeology.datastations.nl</a></td>
-  <td><a href="https://archaeology.datastations.nl/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>DANS Data Station Life Sciences</td>
   <td><a href="https://lifesciences.datastations.nl">lifesciences.datastations.nl</a></td>
-  <td><a href="https://lifesciences.datastations.nl/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>DANS Data Station Physical and Technical Sciences</td>
   <td><a href="https://phys-techsciences.datastations.nl">phys-techsciences.datastations.nl</a></td>
-  <td><a href="https://phys-techsciences.datastations.nl/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>DANS Data Station Social Sciences and Humanities</td>
   <td><a href="https://ssh.datastations.nl">ssh.datastations.nl</a></td>
-  <td><a href="https://ssh.datastations.nl/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -235,10 +235,10 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://dataverse.ird.fr/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>data.sciencespo</td>
   <td><a href="https://data.sciencespo.fr">data.sciencespo.fr</a></td>
-  <td>-</td>
+  <td><a href="https://data.sciencespo.fr/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -253,16 +253,16 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://dataverse.ideal.ufpb.br/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>dataportal.ing.pan.pl</td>
   <td><a href="https://dataportal.ing.pan.pl">dataportal.ing.pan.pl</a></td>
-  <td><a href="https://dataportal.ing.pan.pl/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>DataRepositoriUM</td>
   <td><a href="https://datarepositorium.sdum.uminho.pt">datarepositorium.sdum.uminho.pt</a></td>
-  <td><a href="https://datarepositorium.sdum.uminho.pt/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -283,16 +283,16 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://dv.dataverse.lv/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>DataverseNL</td>
   <td><a href="https://dataverse.nl">dataverse.nl</a></td>
-  <td><a href="https://dataverse.nl/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>DataverseNO</td>
   <td><a href="https://dataverse.no">dataverse.no</a></td>
-  <td><a href="https://dataverse.no/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -337,10 +337,10 @@ _Overall availability: 101/152 (66.45%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>Edmond</td>
   <td><a href="https://edmond.mpdl.mpg.de">edmond.mpdl.mpg.de</a></td>
-  <td><a href="https://edmond.mpdl.mpg.de/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -427,10 +427,10 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://dataverse.ifdc.org/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>IISH Dataverse</td>
   <td><a href="https://datasets.iisg.amsterdam">datasets.iisg.amsterdam</a></td>
-  <td><a href="https://datasets.iisg.amsterdam/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -451,10 +451,10 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://data.cipotato.org/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>ioerDATA</td>
   <td><a href="https://data.fdz.ioer.de">data.fdz.ioer.de</a></td>
-  <td><a href="https://data.fdz.ioer.de/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -481,10 +481,10 @@ _Overall availability: 101/152 (66.45%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>JPL Open Repository</td>
   <td><a href="https://dataverse.jpl.nasa.gov">dataverse.jpl.nasa.gov</a></td>
-  <td><a href="https://dataverse.jpl.nasa.gov/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -493,16 +493,16 @@ _Overall availability: 101/152 (66.45%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>KEEN Data Management Platform</td>
   <td><a href="https://infraverse.zih.tu-dresden.de">infraverse.zih.tu-dresden.de</a></td>
-  <td><a href="https://infraverse.zih.tu-dresden.de/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>KU Leuven RDR</td>
   <td><a href="https://rdr.kuleuven.be">rdr.kuleuven.be</a></td>
-  <td><a href="https://rdr.kuleuven.be/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -565,16 +565,16 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://dataverse.lib.nycu.edu.tw/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>ODISSEI Portal</td>
   <td><a href="https://portal.odissei.nl">portal.odissei.nl</a></td>
-  <td><a href="https://portal.odissei.nl/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>Open Data @ UCLouvain</td>
   <td><a href="https://dataverse.uclouvain.be">dataverse.uclouvain.be</a></td>
-  <td><a href="https://dataverse.uclouvain.be/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>❌</td>
@@ -595,10 +595,10 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://papyrus-datos.co/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>Peking University</td>
   <td><a href="https://opendata.pku.edu.cn">opendata.pku.edu.cn</a></td>
-  <td>-</td>
+  <td><a href="https://opendata.pku.edu.cn/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -649,10 +649,10 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://redata.anii.org.uy/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>Repositorio de Datos Académicos RDA-UNR</td>
   <td><a href="https://dataverse.unr.edu.ar">dataverse.unr.edu.ar</a></td>
-  <td><a href="https://dataverse.unr.edu.ar/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -691,10 +691,10 @@ _Overall availability: 101/152 (66.45%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>Repositorio de Datos de la Universidad del Pacífico (DatasetsUP)</td>
   <td><a href="https://datasets.up.edu.pe">datasets.up.edu.pe</a></td>
-  <td>-</td>
+  <td><a href="https://datasets.up.edu.pe/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -703,10 +703,10 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://dataverse.javeriana.edu.co/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>Repositorio de Datos Universidad Distrital Francisco José de Caldas</td>
   <td><a href="https://datosinvestigacion.udistrital.edu.co">datosinvestigacion.udistrital.edu.co</a></td>
-  <td>-</td>
+  <td><a href="https://datosinvestigacion.udistrital.edu.co/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>❌</td>
@@ -727,10 +727,10 @@ _Overall availability: 101/152 (66.45%)_
   <td>-</td>
 </tr>
 <tr>
-  <td>❌</td>
+  <td>✅</td>
   <td>Repositórios Piloto da Rede Nacional de Ensino e Pesquisa</td>
   <td><a href="https://dadosabertos.rnp.br">dadosabertos.rnp.br</a></td>
-  <td>-</td>
+  <td><a href="https://dadosabertos.rnp.br/openapi">OpenAPI</a></td>
 </tr>
 <tr>
   <td>✅</td>
@@ -751,10 +751,10 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://rodbuk.pl/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>RODBUK AGH</td>
   <td><a href="https://agh.rodbuk.pl">agh.rodbuk.pl</a></td>
-  <td><a href="https://agh.rodbuk.pl/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
@@ -847,10 +847,10 @@ _Overall availability: 101/152 (66.45%)_
   <td><a href="https://dataverse.ucb.edu.bo/openapi">OpenAPI</a></td>
 </tr>
 <tr>
-  <td>✅</td>
+  <td>❌</td>
   <td>UCLA Dataverse</td>
   <td><a href="https://dataverse.ucla.edu">dataverse.ucla.edu</a></td>
-  <td><a href="https://dataverse.ucla.edu/openapi">OpenAPI</a></td>
+  <td>-</td>
 </tr>
 <tr>
   <td>✅</td>
